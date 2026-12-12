@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MDS Gorden">
+  <rect width="64" height="64" rx="14" fill="#0B1F3A"/>
+  <g fill="none" stroke="#F5B800" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="32" cy="19" rx="15" ry="5.4"/>
+    <path d="M17 19v26c0 3 6.7 5.4 15 5.4s15-2.4 15-5.4V19"/>
+    <path d="M17 32c0 3 6.7 5.4 15 5.4s15-2.4 15-5.4"/>
+  </g>
+</svg>
